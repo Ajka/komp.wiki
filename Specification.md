@@ -5,7 +5,7 @@ Reserved keywords which cannot be used as names:
 * if, elseif, else
 * break, cont, ret
 * class
-* def
+* def, extern
 * new, del
 * and, or, in
 * null, true, false
@@ -33,7 +33,9 @@ type var;
 var:= value;
 type var := value; 
 ```
-Names of variables and functions should not start with a digit.
+Names of variables and functions should not start with a digit.  
+Default value of the variable is null.   
+Variable is visited in a block where is declared.
 
 ## Functions & procedures:
 
@@ -50,6 +52,13 @@ def type func(type att1, type att2){
     ret expr;
 }
 ```
+extern functions are declared as:
+```
+extern def type func(type attr);
+```
+
+
+
 ### arrays:
 ```
 type[size] name;
@@ -86,6 +95,7 @@ foreach(type name in iterable){
 }
 
 ```
+-iterables are arrays and sets
 ## If:
 ```
 if(expr1){
