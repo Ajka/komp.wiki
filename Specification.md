@@ -43,6 +43,9 @@ Variable is visited in a block where is declared.
 def void procedure(type att1, type att2){
     statement;   
     statement;   
+    ret;
+
+
 }
 
 
